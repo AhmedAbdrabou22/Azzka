@@ -1,29 +1,23 @@
 import React from 'react';
-import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaClock, FaPaperPlane } from 'react-icons/fa';
+import { FaPhone, FaEnvelope, FaMapMarkerAlt, FaPaperPlane } from 'react-icons/fa';
 
 const contactInfo = [
   {
     icon: FaPhone,
     title: "اتصل بنا",
-    details: ["+20 123 456 7890", "+20 100 200 3000"],
+    detail: "+20 123 456 7890",
     color: "from-blue-500 to-cyan-500"
   },
   {
     icon: FaEnvelope,
     title: "البريد الإلكتروني",
-    details: ["info@tourismcrm.com", "support@tourismcrm.com"],
-    color: "from-green-500 to-emerald-500"
+    detail: "info@tourismcrm.com",
+    color: "from-purple-500 to-pink-500"
   },
   {
     icon: FaMapMarkerAlt,
     title: "العنوان",
-    details: ["القاهرة، مصر", "شارع التحرير، الدقي"],
-    color: "from-purple-500 to-pink-500"
-  },
-  {
-    icon: FaClock,
-    title: "ساعات العمل",
-    details: ["السبت - الخميس: 9 ص - 6 م", "الجمعة: مغلق"],
+    detail: "القاهرة، مصر",
     color: "from-orange-500 to-red-500"
   }
 ];
@@ -98,25 +92,6 @@ const ContactUs = () => {
                 />
               </div>
 
-              {/* Subject */}
-              <div>
-                <label htmlFor="subject" className="block text-gray-900 font-bold mb-2 text-lg">
-                  الموضوع
-                </label>
-                <select
-                  id="subject"
-                  name="subject"
-                  className="w-full px-5 py-4 rounded-xl border-2 border-gray-200 focus:border-[#fe6813] focus:outline-none transition-colors duration-200 text-gray-900"
-                  required
-                >
-                  <option value="">اختر الموضوع</option>
-                  <option value="demo">طلب عرض توضيحي</option>
-                  <option value="support">دعم فني</option>
-                  <option value="sales">استفسار عن المبيعات</option>
-                  <option value="partnership">فرص الشراكة</option>
-                  <option value="other">أخرى</option>
-                </select>
-              </div>
 
               {/* Message */}
               <div>
@@ -145,15 +120,15 @@ const ContactUs = () => {
           </div>
 
           {/* Right Side - Contact Info */}
-          <div className="space-y-8">
+          <div className="space-y-6">
             {/* Intro Text */}
             <div className="bg-gradient-to-br from-[#500d75] to-[#6b1a99] rounded-3xl p-8 text-white">
               <h3 className="text-3xl font-bold mb-4">
                 نسعد بسماع رأيك
               </h3>
               <p className="text-lg text-gray-100 leading-relaxed">
-                سواء كنت تبحث عن معلومات عن منتجاتنا، أو تحتاج إلى دعم فني، أو ترغب في مناقشة فرص الشراكة، 
-                فريقنا المتخصص جاهز لمساعدتك. نحن نؤمن بأن التواصل الفعال هو أساس بناء علاقات ناجحة مع عملائنا.
+                فريقنا المتخصص جاهز لمساعدتك والإجابة على جميع استفساراتك.
+                نرد على جميع الرسائل خلال 24 ساعة.
               </p>
             </div>
 
@@ -166,32 +141,22 @@ const ContactUs = () => {
                     key={index}
                     className="bg-white rounded-2xl p-6 shadow-lg border-2 border-gray-100 hover:border-[#fe6813]/30 transition-all duration-300 hover:scale-105"
                   >
-                    <div className="flex items-start gap-4">
+                    <div className="flex items-center gap-4">
                       <div className={`flex-shrink-0 w-14 h-14 rounded-xl bg-gradient-to-br ${info.color} flex items-center justify-center`}>
                         <IconComponent className="text-2xl text-white" />
                       </div>
                       <div className="flex-1">
-                        <h4 className="text-xl font-bold text-gray-900 mb-2">
+                        <h4 className="text-lg font-bold text-gray-900 mb-1">
                           {info.title}
                         </h4>
-                        {info.details.map((detail, idx) => (
-                          <p key={idx} className="text-gray-600 text-lg">
-                            {detail}
-                          </p>
-                        ))}
+                        <p className="text-gray-600 text-base">
+                          {info.detail}
+                        </p>
                       </div>
                     </div>
                   </div>
                 );
               })}
-            </div>
-
-            {/* Social Media or Additional CTA */}
-            <div className="bg-[#fe6813] rounded-2xl p-6 text-white text-center">
-              <h4 className="text-2xl font-bold mb-2">استجابة سريعة</h4>
-              <p className="text-lg">
-                نرد على جميع الرسائل خلال 24 ساعة في أيام العمل
-              </p>
             </div>
           </div>
         </div>

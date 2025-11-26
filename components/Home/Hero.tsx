@@ -26,7 +26,7 @@ export default function Hero() {
                     {/* Text Content - Right Side */}
                     <div className="text-center lg:text-right space-y-8">
                         <h1 className="text-5xl md:text-6xl lg:text-7xl font-bold text-white leading-tight">
-                            نظام <span className="text-[#fe6813]">اذكي</span> شامل
+                            نظام <span className="text-[#fe6813]">أذكى</span> شامل
                             <span className="block text-[#fe6813] mt-3">لإدارة شركتك السياحية</span>
                         </h1>
 

@@ -1,9 +1,9 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import "./globals.css";
-import NavBar from "@/components/Shared/NavBar";
+import NavBar from "../components/Shared/NavBar";
 import { Cairo } from "next/font/google";
-import Footer from "@/components/Shared/Footer";
+import Footer from "../components/Shared/Footer";
 const cairo = Cairo({
   subsets: ["arabic", "latin"],
   weight: ["400", "500", "600", "700"], // اختياري: حسب الحاجة
